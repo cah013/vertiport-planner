@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Vertiport Planner | 3D Site Selection & Investment Decision Platform</title>
+    <meta name="description" content="Intelligent 3D site selection and investment decision platform for low-altitude economy infrastructure — vertiport planning for eVTOL and UAV operations.">
+    <link rel="stylesheet" href="assets/css/styles.css">
+  </head>
+  <body class="site-body" data-page="overview">
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="index.html">
+          <span class="brand-mark">VP</span>
+          <span class="brand-copy">
+            <strong>Vertiport Planner</strong>
+            <span>3D Site Selection &amp; Investment Platform</span>
+          </span>
+        </a>
+        <nav class="nav">
+          <a data-nav="overview" href="index.html">Overview</a>
+          <a data-nav="map" href="pages/map.html">Site Screening</a>
+          <a data-nav="detail" href="pages/site-detail.html">Site Detail</a>
+          <a data-nav="configurator" href="pages/map.html?cfg=1">Configurator</a>
+          <a data-nav="simulation" href="pages/simulation.html">Route Simulation</a>
+          <a data-nav="decision" href="pages/decision.html">Investment Decision</a>
+        </nav>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">Low-Altitude Economy Infrastructure Planning</span>
+          <h1>Site selection, scheme generation, simulation and investment — in a single closed loop.</h1>
+          <p>
+            This is not a map viewer. It is a decision system for organisations building vertiport infrastructure —
+            developers, operators, campus owners and government partners. It answers whether a location is viable,
+            what it should look like, what it costs, whether it can get regulatory approval, and whether it is
+            worth prioritising.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="pages/map.html">Start Site Screening</a>
+            <a class="button button-secondary" href="pages/decision.html">Investment Ranking</a>
+            <a class="button button-secondary" href="pages/map.html?cfg=1">Configurator Demo</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="visual-canvas" aria-hidden="true">
+            <div class="city-block block-a"></div>
+            <div class="city-block block-b"></div>
+            <div class="city-block block-c"></div>
+            <div class="city-block block-d"></div>
+            <div class="city-block block-e"></div>
+            <div class="city-block block-f"></div>
+            <div class="verti-ring ring-a"></div>
+            <div class="verti-ring ring-b"></div>
+          </div>
+          <div class="visual-stats">
+            <div class="visual-stat">
+              <span>Candidate Sites</span>
+              <strong>148</strong>
+            </div>
+            <div class="visual-stat">
+              <span>Passed Hard Gates</span>
+              <strong>36</strong>
+            </div>
+            <div class="visual-stat">
+              <span>Priority Sites</span>
+              <strong>7</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <main class="page-shell">
+      <section>
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">City Projects</span>
+            <h2 class="section-title">Run the full decision chain through a single city demo first</h2>
+          </div>
+          <p class="section-subtitle">
+            The first prototype focuses on Hong Kong — it simultaneously demonstrates rooftop, waterfront, campus and airport-connection site types in one dense, data-rich environment.
+          </p>
+        </div>
+        <div class="cities-grid" id="cityGrid"></div>
+      </section>
+
+      <section>
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">Recent Analyses</span>
+            <h2 class="section-title">Recently analysed sites and project snapshots</h2>
+          </div>
+          <p class="section-subtitle">
+            Return directly to a previously analysed candidate, continue configuring a scheme, or review a specific investment scenario.
+          </p>
+        </div>
+        <div class="recent-grid" id="recentGrid"></div>
+      </section>
+
+      <section>
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">Six-Step Workflow</span>
+            <h2 class="section-title">From project modelling to investment recommendation — one connected path</h2>
+          </div>
+          <p class="section-subtitle">
+            The platform is a sequential six-step workflow, not six isolated pages. Each step carries context — site, scheme, scenario and persona — into the next.
+          </p>
+        </div>
+        <div class="workflow-grid" id="workflowGrid"></div>
+      </section>
+
+      <section>
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">Scoring Model</span>
+            <h2 class="section-title">Hard gates first, then role-weighted composite score</h2>
+          </div>
+          <p class="section-subtitle">
+            Geometry, airspace, obstacles, wind environment and fire egress are treated as binary gate conditions —
+            not blended into an average. Only sites that pass all hard gates enter the weighted scoring model.
+          </p>
+        </div>
+        <div class="score-grid" id="scoringGrid"></div>
+      </section>
+
+      <section>
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">Platform Highlights</span>
+            <h2 class="section-title">Evidence chains as a product, not a slide deck</h2>
+          </div>
+          <p class="section-subtitle">
+            This prototype already connects recommended sites, scheme tiers, implementation timelines and next actions into a single navigable interface — ready for product review or investor briefing.
+          </p>
+        </div>
+        <div class="highlights-grid" id="overviewHighlights"></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-inner">
+        <span>Vertiport Planner · Prototype · <span data-year></span></span>
+        <div class="footer-links">
+          <a href="pages/map.html">Site Screening Map</a>
+          <a href="pages/map.html?cfg=1">Configurator</a>
+          <a href="pages/decision.html">Investment Decision</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
